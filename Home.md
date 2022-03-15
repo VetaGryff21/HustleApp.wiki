@@ -7,3 +7,5 @@ The app:
 - has a metronome for 3 counts
 - has a bpm-analyzer (listen-and-count)
 - has a player (for device's files)
+
+The back end application is [HustleDBServer](https://github.com/VetaGryff21/HustleDBServer)
